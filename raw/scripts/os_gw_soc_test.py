@@ -14,7 +14,7 @@ inp = inp.replace('      &PRINT\n        &RESTART ON\n          BACKUP_COPIES 0\
 inp = inp.replace('      ADDED_MOS 24\n', '      ADDED_MOS -1\n')
 inp = inp.replace('BASIS_SET aug-DZ1-MOLOPT-PBE-GTH-q16', 'BASIS_SET aug-DZVP-MOLOPT-GTH-q16-tier-1')
 inp = inp.replace('BASIS_SET TZVP-MOLOPT-PBE-GTH-q6', 'BASIS_SET aug-DZVP-MOLOPT-GTH-q6-tier-1')
-inp = inp.replace('&END DFT\n', '&END DFT\n  &PROPERTIES\n    &BANDSTRUCTURE\n      &GW\n      &END GW\n'
+inp = inp.replace('&END DFT\n', '&END DFT\n  &PROPERTIES\n    &BANDSTRUCTURE\n      &GW\n        &AUTO_RI\n          RI_AO_RATIO 3.0\n        &END AUTO_RI\n      &END GW\n'
                   '      &SOC\n      &END SOC\n    &END BANDSTRUCTURE\n  &END PROPERTIES\n')
 inp = inp.replace('      PERIODIC XYZ\n', '      PERIODIC XY\n')
 assert 'PERIODIC XY\n' in inp and 'KS_CSR' not in inp and inp.count('aug-DZVP-MOLOPT-GTH-q16-tier-1') == 1
