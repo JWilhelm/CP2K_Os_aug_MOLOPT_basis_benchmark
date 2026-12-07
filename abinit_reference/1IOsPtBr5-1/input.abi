@@ -1,0 +1,45 @@
+# Independent 150-Ha same-density upper-band correction for 1IOsPtBr5-1
+# Prior target: 50 bands; present: 54 with nbdbuf=4
+acell 3*1.0 angstrom
+rprim
+6.633745726740 -0.692393635161 0.000000000000
+-2.767703525292 6.052367955435 0.000000000000
+-0.000000000000 0.000000000000 17.933598397970
+natom 8
+ntypat 4
+znucl 35 76 53 78
+typat 1 2 1 1 1 3 4 1
+xred
+0.822290641456 0.187789987479 0.581350557730
+0.498134397354 0.166775335192 0.503085554742
+0.192011081298 0.841625230052 0.581790567985
+0.822080402344 0.479663692515 0.427377461479
+0.485810416662 0.842929867195 0.428429503845
+0.172828942306 0.174004845038 0.418209432015
+0.162606145536 0.502451653029 0.503345454328
+0.476333241010 0.471968753200 0.578848849885
+ecut 150
+ixc 11
+nsppol 1
+nspinor 1
+nsym 1
+occopt 3
+tsmear 0.002
+nband 54
+getden_filepath "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/references_all36_v2/1IOsPtBr5-1/150Ha/inputo_DS1_DEN"
+iscf -2
+nstep 300
+tolwfr 1.0d-12
+kptopt 0
+nkpt 4
+kpt
+0 0 0
+0.5 0 0
+0 0.5 0
+0.5 0.5 0
+wtk 4*1
+prteig 1
+prtwf 1
+nbdbuf 4
+enunit 1
+pseudos "Br_GTH-PBE-q7_CP2K-SOC.psp10, Os_GTH-PBE-q16_CP2K-SOC.psp10, I_GTH-PBE-q7_CP2K-SOC.psp10, Pt_GTH-PBE-q18_CP2K-SOC.psp10"

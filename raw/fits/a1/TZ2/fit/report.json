@@ -1,0 +1,45 @@
+{
+  "success": false,
+  "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+  "iterations": 600,
+  "evaluations": 660,
+  "elapsed_seconds": 300.76515827002004,
+  "best_loss": 0.06652616555434943,
+  "final_loss": 0.06652616555434943,
+  "cases": {
+    "1IOsPtBr5-1_Os_TZ2_a1": {
+      "condition": 148610.200883896,
+      "valid": true,
+      "rmse_ev": 0.3229816794066714,
+      "n_bands": 106,
+      "max_abs_ev": 1.7387956735400216
+    },
+    "2OsS2-1_Os_TZ2_a1": {
+      "condition": 23438569.781041257,
+      "valid": true,
+      "rmse_ev": 0.12093377961600918,
+      "n_bands": 87,
+      "max_abs_ev": 0.6776455514951873
+    },
+    "2OsSe2-1_Os_TZ2_a1": {
+      "condition": 16900850.315973952,
+      "valid": true,
+      "rmse_ev": 0.24557716358749174,
+      "n_bands": 91,
+      "max_abs_ev": 1.1872689207020635
+    },
+    "2OsTe2-1_Os_TZ2_a1": {
+      "condition": 7213367.718234772,
+      "valid": true,
+      "rmse_ev": 0.2947106626119128,
+      "n_bands": 102,
+      "max_abs_ev": 1.3077232097361255
+    }
+  },
+  "input_sha256": {
+    "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/fits/a1/TZ2/cases/1IOsPtBr5-1/1IOsPtBr5-1_Os_TZ2_a1.npz": "66dc1c15410729b4c0bfeb8be6cdb0210ef07dde47804f2dce74aa11dd84d11a",
+    "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/fits/a1/TZ2/cases/2OsS2-1/2OsS2-1_Os_TZ2_a1.npz": "8bb181d84c68388468d7f2684b2f1cedd4ddfde35322546e4beccc0fd1baf7de",
+    "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/fits/a1/TZ2/cases/2OsSe2-1/2OsSe2-1_Os_TZ2_a1.npz": "f8f3e6ac21513402187599ad0393685be648b65480c9c6bdd103154bafe68455",
+    "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/fits/a1/TZ2/cases/2OsTe2-1/2OsTe2-1_Os_TZ2_a1.npz": "9671ab65114badd1f88c90456ff01aa0631666f24fdef98e368ff0e03c028f79"
+  }
+}

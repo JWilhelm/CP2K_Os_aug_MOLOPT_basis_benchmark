@@ -1,0 +1,26 @@
+{
+  "uid": "1IOsPtBr5-1",
+  "family": "TZ2",
+  "candidate": "a2",
+  "target": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/references_buffer_plus4_nscf_remaining_v1/1IOsPtBr5-1/inputo_EIG",
+  "target_sha256": "d97bc5b76368761e00249f8cf8c89a79b435ce25863c888accce3b2a465c94d1",
+  "primitive_sha256": "93ac2ecb31325dd5ffcbf41a38f26936517bda40f2df884038bda3136455ff28",
+  "trial_sha256": "0e63e31808ef36522e9a329c649c2da1bd572c594e6039015e74dd27972704ef",
+  "nocc": 38,
+  "nband": 54,
+  "nref": 312,
+  "ntrial": 197,
+  "nparameters": 30,
+  "cbm_margin_ev": 6.76539,
+  "atoms": [
+    "Br",
+    "Os",
+    "Br",
+    "Br",
+    "Br",
+    "I",
+    "Pt",
+    "Br"
+  ],
+  "case_sha256": "1341f1c9ff3f655271dfcd2ec4106862c855be2109ab5b4740058658059b93ab"
+}

@@ -1,0 +1,43 @@
+# Independent 150-Ha same-density upper-band correction for 2OsSe2-1
+# Prior target: 40 bands; present: 44 with nbdbuf=4
+acell 3*1.0 angstrom
+rprim
+3.665727253539 -0.000000000000 0.000000000000
+-0.000000000000 5.763144719812 0.000000000000
+0.000000000000 0.000000000000 17.722718838340
+natom 6
+ntypat 2
+znucl 76 34
+typat 1 2 2 1 2 2
+xred
+0.000000000000 0.052608462472 0.501684020235
+0.500000000000 0.153427792423 0.593989456192
+1.000000000000 0.346572207100 0.406010543707
+0.500000000000 0.447391537704 0.498315979650
+0.000000000000 0.655310921755 0.568889366126
+0.500000000000 0.844689078658 0.431110633970
+ecut 150
+ixc 11
+nsppol 1
+nspinor 1
+nsym 1
+occopt 3
+tsmear 0.002
+nband 44
+getden_filepath "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/references_all36_v2/2OsSe2-1/150Ha/inputo_DS1_DEN"
+iscf -2
+nstep 300
+tolwfr 1.0d-12
+kptopt 0
+nkpt 4
+kpt
+0 0 0
+0.5 0 0
+0 0.5 0
+0.5 0.5 0
+wtk 4*1
+prteig 1
+prtwf 1
+nbdbuf 4
+enunit 1
+pseudos "Os_GTH-PBE-q16_CP2K-SOC.psp10, Se_GTH-PBE-q6_CP2K-SOC.psp10"

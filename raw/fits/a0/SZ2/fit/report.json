@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+  "iterations": 127,
+  "evaluations": 168,
+  "elapsed_seconds": 53.65329626004677,
+  "best_loss": 0.0706088012065056,
+  "final_loss": 0.0706088012065056,
+  "cases": {
+    "1IOsPtBr5-1_Os_SZ2_a0": {
+      "condition": 6776.271064615191,
+      "valid": true,
+      "rmse_ev": 0.3402271607726993,
+      "n_bands": 106,
+      "max_abs_ev": 1.90411390093242
+    },
+    "2OsS2-1_Os_SZ2_a0": {
+      "condition": 968592.3279163481,
+      "valid": true,
+      "rmse_ev": 0.12909788372623665,
+      "n_bands": 87,
+      "max_abs_ev": 0.6717185776528671
+    },
+    "2OsSe2-1_Os_SZ2_a0": {
+      "condition": 773254.6063073217,
+      "valid": true,
+      "rmse_ev": 0.2501286208021774,
+      "n_bands": 91,
+      "max_abs_ev": 1.2282113593326134
+    },
+    "2OsTe2-1_Os_SZ2_a0": {
+      "condition": 597202.0410617556,
+      "valid": true,
+      "rmse_ev": 0.295719619524268,
+      "n_bands": 102,
+      "max_abs_ev": 1.0817467661015163
+    }
+  },
+  "input_sha256": {
+    "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/fits/a0/SZ2/cases/1IOsPtBr5-1/1IOsPtBr5-1_Os_SZ2_a0.npz": "75c2e87ba950eb71d132d005fb003876501d2ceb1759d36e45f56afcc54caeb3",
+    "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/fits/a0/SZ2/cases/2OsS2-1/2OsS2-1_Os_SZ2_a0.npz": "8006acac3059593e3664dde038d67196005db6abbd21b402b7c2482c8153db7d",
+    "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/fits/a0/SZ2/cases/2OsSe2-1/2OsSe2-1_Os_SZ2_a0.npz": "bbd104610c7f8122ddd1624363acdb39a38012158051140b9940016539b4a84c",
+    "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/fits/a0/SZ2/cases/2OsTe2-1/2OsTe2-1_Os_SZ2_a0.npz": "6072e952cdaa779daab1eb56c9474e3d5979b6dcd66fd0cea3fe25e98d23b8f6"
+  }
+}

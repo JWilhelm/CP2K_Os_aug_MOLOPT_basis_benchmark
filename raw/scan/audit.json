@@ -1,0 +1,617 @@
+{
+  "scope": "12 Os primitive H/S runs",
+  "jobs": [
+    {
+      "uid": "1IOsPtBr5-1",
+      "element": "Os",
+      "candidate": "a0",
+      "exponent": 0.05,
+      "output_sha256": "9ccf33686c5c0a187339992be7d2bee1126e9aa8e71512888a602e871373a6e2",
+      "cp2k_warning_count": 1,
+      "cell_orientation_warning": true,
+      "csr": [
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a0/1IOsPtBr5-1/1IOsPtBr5-1_primitive_a0-KS_SPIN_1_K_1-1_0.csr",
+          "size": 6132672,
+          "sha256": "564ef568941334dee55072f6c02f409e83c4f5815f613b2f9bad6774d5e06169"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a0/1IOsPtBr5-1/1IOsPtBr5-1_primitive_a0-S_SPIN_1_K_1-1_0.csr",
+          "size": 6132672,
+          "sha256": "2c6c329aaea2bd77f8ee039fe5408e5b243dd2f4bed791aa320af8053fd907ea"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a0/1IOsPtBr5-1/1IOsPtBr5-1_primitive_a0-KS_SPIN_1_K_2-1_0.csr",
+          "size": 6132672,
+          "sha256": "21fa0599a13d8e1b2dde85033f4b8cc4728318d1c6e3332b1da40e2a8cf79f20"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a0/1IOsPtBr5-1/1IOsPtBr5-1_primitive_a0-S_SPIN_1_K_2-1_0.csr",
+          "size": 6132672,
+          "sha256": "2373f17b4767064957575b6d643c13e7d3694472e4964aed6fb60e5bc137f78c"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a0/1IOsPtBr5-1/1IOsPtBr5-1_primitive_a0-KS_SPIN_1_K_3-1_0.csr",
+          "size": 6132672,
+          "sha256": "76695085a5e9f3bee5f68c141db262d68d555566eb8b329cff8d833099fad7bf"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a0/1IOsPtBr5-1/1IOsPtBr5-1_primitive_a0-S_SPIN_1_K_3-1_0.csr",
+          "size": 6132672,
+          "sha256": "d573572ad9ccabde424adc6198ec40f96058cec527d667c9a4cf1c9a4bbc093a"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a0/1IOsPtBr5-1/1IOsPtBr5-1_primitive_a0-KS_SPIN_1_K_4-1_0.csr",
+          "size": 6132672,
+          "sha256": "fcd17c4c5d4d31faf5b2727f7fe19d3239fd9418912b4de43396dd535119a056"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a0/1IOsPtBr5-1/1IOsPtBr5-1_primitive_a0-S_SPIN_1_K_4-1_0.csr",
+          "size": 6132672,
+          "sha256": "006275fd3f72c318ad8b919c4db9b02d9259de2f141035447112b5d975115cdc"
+        }
+      ]
+    },
+    {
+      "uid": "1IOsPtBr5-1",
+      "element": "Os",
+      "candidate": "a1",
+      "exponent": 0.060415,
+      "output_sha256": "1e61cb7418771b305fd0bdd54e12b4a5523a2581a5786ae850fc00f94f57e4df",
+      "cp2k_warning_count": 1,
+      "cell_orientation_warning": true,
+      "csr": [
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a1/1IOsPtBr5-1/1IOsPtBr5-1_primitive_a1-KS_SPIN_1_K_1-1_0.csr",
+          "size": 6132672,
+          "sha256": "88b1787d34872e2e7bb627971874d5a0443a683d0c8393af704ca758eb955d92"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a1/1IOsPtBr5-1/1IOsPtBr5-1_primitive_a1-S_SPIN_1_K_1-1_0.csr",
+          "size": 6132672,
+          "sha256": "1f3580f0d62bc72e628924cb3f60e7b236f0c8aba379872a409cade5a7773462"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a1/1IOsPtBr5-1/1IOsPtBr5-1_primitive_a1-KS_SPIN_1_K_2-1_0.csr",
+          "size": 6132672,
+          "sha256": "ae004ff0bace7beff74cde5bcc68a0df55ddf9ace21eaca71084c9f6fc48c7d8"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a1/1IOsPtBr5-1/1IOsPtBr5-1_primitive_a1-S_SPIN_1_K_2-1_0.csr",
+          "size": 6132672,
+          "sha256": "56f3adaff8cec746fab5c42f2a0336516ed1b3c455784fc015ddfec1a5566af6"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a1/1IOsPtBr5-1/1IOsPtBr5-1_primitive_a1-KS_SPIN_1_K_3-1_0.csr",
+          "size": 6132672,
+          "sha256": "8c8734d17548f5d99d4f38c39b7c3958bb5acab87202c11f8b1d3bab4b991143"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a1/1IOsPtBr5-1/1IOsPtBr5-1_primitive_a1-S_SPIN_1_K_3-1_0.csr",
+          "size": 6132672,
+          "sha256": "7b60024f3147b2bfbe35d843778c8db4cdea527edf9df922c5421dffcb992f2f"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a1/1IOsPtBr5-1/1IOsPtBr5-1_primitive_a1-KS_SPIN_1_K_4-1_0.csr",
+          "size": 6132672,
+          "sha256": "9b7c6b47003841262fe338ffdaf7e5582caf8567756998fffe319ed97cbf4766"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a1/1IOsPtBr5-1/1IOsPtBr5-1_primitive_a1-S_SPIN_1_K_4-1_0.csr",
+          "size": 6132672,
+          "sha256": "fbe04af5ceefe8d3f8a5201664505b1eb7ce3693720a3df0351667368454dd62"
+        }
+      ]
+    },
+    {
+      "uid": "1IOsPtBr5-1",
+      "element": "Os",
+      "candidate": "a2",
+      "exponent": 0.066664,
+      "output_sha256": "ed26a6d56e2e555c1e0889c12d5a0a1edcd4b6c4f76733dec474d444291d11a4",
+      "cp2k_warning_count": 1,
+      "cell_orientation_warning": true,
+      "csr": [
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a2/1IOsPtBr5-1/1IOsPtBr5-1_primitive_a2-KS_SPIN_1_K_1-1_0.csr",
+          "size": 6132672,
+          "sha256": "de651ad68f69608599825d7b2318b111bcf3c3f987b5af95e3fc96fb4d301009"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a2/1IOsPtBr5-1/1IOsPtBr5-1_primitive_a2-S_SPIN_1_K_1-1_0.csr",
+          "size": 6132672,
+          "sha256": "d0503814168e42d9eca26f6e8c0c89d8b70d72c09763ca62dccd649aa0679fd4"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a2/1IOsPtBr5-1/1IOsPtBr5-1_primitive_a2-KS_SPIN_1_K_2-1_0.csr",
+          "size": 6132672,
+          "sha256": "1e9a2cebf6f812b129033dcdd4b8b2837f5c9bed58ed4f813377c57871f2e88e"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a2/1IOsPtBr5-1/1IOsPtBr5-1_primitive_a2-S_SPIN_1_K_2-1_0.csr",
+          "size": 6132672,
+          "sha256": "2beda52f39eada0047f134395323d7b805e5d7ef5d864fc568f365be5c5d7aa8"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a2/1IOsPtBr5-1/1IOsPtBr5-1_primitive_a2-KS_SPIN_1_K_3-1_0.csr",
+          "size": 6132672,
+          "sha256": "9b1629fd362ba0745d7123ae07339c7a6bb0c06042e70007cb7d961560b8e71e"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a2/1IOsPtBr5-1/1IOsPtBr5-1_primitive_a2-S_SPIN_1_K_3-1_0.csr",
+          "size": 6132672,
+          "sha256": "ccb95644034e5459a714b0dd6418111786f678b3112553ca0bf5204f225ca817"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a2/1IOsPtBr5-1/1IOsPtBr5-1_primitive_a2-KS_SPIN_1_K_4-1_0.csr",
+          "size": 6132672,
+          "sha256": "a5d9207bd2af981460726a5c3403fbc7e07a716a2c9eaa7cd04c5c2831c00257"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a2/1IOsPtBr5-1/1IOsPtBr5-1_primitive_a2-S_SPIN_1_K_4-1_0.csr",
+          "size": 6132672,
+          "sha256": "cf4e08d79609b002a05ba82db5fcf43b99c3fbae79096604e9e838e368955c45"
+        }
+      ]
+    },
+    {
+      "uid": "2OsS2-1",
+      "element": "Os",
+      "candidate": "a0",
+      "exponent": 0.05,
+      "output_sha256": "541eb423fa523ad369b3e89bc00cbd624870adf63c35a16ec42a88091723d156",
+      "cp2k_warning_count": 0,
+      "cell_orientation_warning": false,
+      "csr": [
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a0/2OsS2-1/2OsS2-1_primitive_a0-KS_SPIN_1_K_1-1_0.csr",
+          "size": 11007612,
+          "sha256": "872ead77bf0bfb9b4fa28b129e666bf9a0c741571d14432c73472c49c4bc0e07"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a0/2OsS2-1/2OsS2-1_primitive_a0-S_SPIN_1_K_1-1_0.csr",
+          "size": 11007612,
+          "sha256": "cdfee9c69a3471657c06e1de5163fa4ea005528140a09f5cd3e7ee7d73195a84"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a0/2OsS2-1/2OsS2-1_primitive_a0-KS_SPIN_1_K_2-1_0.csr",
+          "size": 11007612,
+          "sha256": "531549c4a4582ea7a98aade9245726443e1c4366a2c1c96d607f84579ab356f9"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a0/2OsS2-1/2OsS2-1_primitive_a0-S_SPIN_1_K_2-1_0.csr",
+          "size": 11007612,
+          "sha256": "9df4deb2dfd425b1a209ed7aa1de82e6237600226a677e024b71760ae9e176ff"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a0/2OsS2-1/2OsS2-1_primitive_a0-KS_SPIN_1_K_3-1_0.csr",
+          "size": 11007612,
+          "sha256": "c7941833fff99f0e525f0247fcfb00860fa985e1bc54bdf9e679aeea27b735d5"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a0/2OsS2-1/2OsS2-1_primitive_a0-S_SPIN_1_K_3-1_0.csr",
+          "size": 11007612,
+          "sha256": "a64509eb0d53721f28769df58a39f590e266b813618d41a31ceb7a14733661ea"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a0/2OsS2-1/2OsS2-1_primitive_a0-KS_SPIN_1_K_4-1_0.csr",
+          "size": 11007612,
+          "sha256": "a1e8f09c3c9672e500ad0399211c6ed4cfdbb66c72b9d7c024b9f308f0a04a2d"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a0/2OsS2-1/2OsS2-1_primitive_a0-S_SPIN_1_K_4-1_0.csr",
+          "size": 11007612,
+          "sha256": "4fc520ac0f248941fa209fc3f573f3594a92f9f3a7b1575a43deace25632ca17"
+        }
+      ]
+    },
+    {
+      "uid": "2OsS2-1",
+      "element": "Os",
+      "candidate": "a1",
+      "exponent": 0.060415,
+      "output_sha256": "8b6f9058edabf029a9fd335309c39af31ac8b42784bb49ecba95d1746a17009a",
+      "cp2k_warning_count": 0,
+      "cell_orientation_warning": false,
+      "csr": [
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a1/2OsS2-1/2OsS2-1_primitive_a1-KS_SPIN_1_K_1-1_0.csr",
+          "size": 11007612,
+          "sha256": "f0fdd0cc76c4ce29ef4e56a65dd08256ae0245e11d9cdb7c87311f860cf9586d"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a1/2OsS2-1/2OsS2-1_primitive_a1-S_SPIN_1_K_1-1_0.csr",
+          "size": 11007612,
+          "sha256": "34f45e0f6e2ca15adc2980b6911f13c1707484a7f57a8eac0b2f19e00b53d651"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a1/2OsS2-1/2OsS2-1_primitive_a1-KS_SPIN_1_K_2-1_0.csr",
+          "size": 11007612,
+          "sha256": "8afd83b37de83db9a734fa591e2ceca02454b75bebd3b75229d37c73d23e6b10"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a1/2OsS2-1/2OsS2-1_primitive_a1-S_SPIN_1_K_2-1_0.csr",
+          "size": 11007612,
+          "sha256": "9ae241ed922596e34771bf187433700e966c45ab7adf19d5bce2e8d3f097762a"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a1/2OsS2-1/2OsS2-1_primitive_a1-KS_SPIN_1_K_3-1_0.csr",
+          "size": 11007612,
+          "sha256": "537c03650d79bf0569dae5022c222e6c405b377fa04705bb4327e723f4d86021"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a1/2OsS2-1/2OsS2-1_primitive_a1-S_SPIN_1_K_3-1_0.csr",
+          "size": 11007612,
+          "sha256": "9f170c27e2083e72bbc422101a3d28bd6b0116e27cc03e06adcc244592cd1eb3"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a1/2OsS2-1/2OsS2-1_primitive_a1-KS_SPIN_1_K_4-1_0.csr",
+          "size": 11007612,
+          "sha256": "14cb28badca3c4c8dfc7e2a05677024cd8489dbbcb542d039e9f8cb031cf1658"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a1/2OsS2-1/2OsS2-1_primitive_a1-S_SPIN_1_K_4-1_0.csr",
+          "size": 11007612,
+          "sha256": "d85c7adced676ef2c8177c32523a36b676d517864859c66fa5097140e66bcde7"
+        }
+      ]
+    },
+    {
+      "uid": "2OsS2-1",
+      "element": "Os",
+      "candidate": "a2",
+      "exponent": 0.066664,
+      "output_sha256": "c8c90cfe126f150e8b85579df34ca7cea6a1a2b58d98ee90ddf755761bf4d9cc",
+      "cp2k_warning_count": 0,
+      "cell_orientation_warning": false,
+      "csr": [
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a2/2OsS2-1/2OsS2-1_primitive_a2-KS_SPIN_1_K_1-1_0.csr",
+          "size": 11007612,
+          "sha256": "de9b6c87050e87aadb41299010188d9b1e5c2b3b60610eca01ee7080408ee165"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a2/2OsS2-1/2OsS2-1_primitive_a2-S_SPIN_1_K_1-1_0.csr",
+          "size": 11007612,
+          "sha256": "34487d5d942157db36470ad4951c0cdde55db0c57718577cc55689fa4904913a"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a2/2OsS2-1/2OsS2-1_primitive_a2-KS_SPIN_1_K_2-1_0.csr",
+          "size": 11007612,
+          "sha256": "49eea1022466668e437418645d6d5d1279ce9d470cc3e86884f96a7fcc1bc0b0"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a2/2OsS2-1/2OsS2-1_primitive_a2-S_SPIN_1_K_2-1_0.csr",
+          "size": 11007612,
+          "sha256": "a274008682aa3894fcff9ab44e97324ed7d854d458255e6747e19ac09c06cd5f"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a2/2OsS2-1/2OsS2-1_primitive_a2-KS_SPIN_1_K_3-1_0.csr",
+          "size": 11007612,
+          "sha256": "19986eac310d617242f4e13b8a5a079b4640cbf3fae812c9d4e54487198f7cf5"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a2/2OsS2-1/2OsS2-1_primitive_a2-S_SPIN_1_K_3-1_0.csr",
+          "size": 11007612,
+          "sha256": "2dbffac14d9a41c87ee0417fd7bea1b33d4de2b9072ec160af2ab6ce7ff5662d"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a2/2OsS2-1/2OsS2-1_primitive_a2-KS_SPIN_1_K_4-1_0.csr",
+          "size": 11007612,
+          "sha256": "3b6db95cde22bb655c295e8d8f9e760a9ac1386e4779514a4c34f3df9f6ee5db"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a2/2OsS2-1/2OsS2-1_primitive_a2-S_SPIN_1_K_4-1_0.csr",
+          "size": 11007612,
+          "sha256": "522d6056f087214be84bf161ee79438501628d5ced8471a3ef1189fce051082f"
+        }
+      ]
+    },
+    {
+      "uid": "2OsSe2-1",
+      "element": "Os",
+      "candidate": "a0",
+      "exponent": 0.05,
+      "output_sha256": "4ffa005e97135f86bbed0a4506395ac1f8040e18e1a8cd67e2a2e6c761e896d5",
+      "cp2k_warning_count": 0,
+      "cell_orientation_warning": false,
+      "csr": [
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a0/2OsSe2-1/2OsSe2-1_primitive_a0-KS_SPIN_1_K_1-1_0.csr",
+          "size": 11007612,
+          "sha256": "34905df7c47e57583969a0893f791e8e11ec812bca8f864563b2acc49cf7ffa2"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a0/2OsSe2-1/2OsSe2-1_primitive_a0-S_SPIN_1_K_1-1_0.csr",
+          "size": 11007612,
+          "sha256": "aef59ff1100ffa417e9276fd81cee8760236df66cbe5fc636fa0efb1e912a258"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a0/2OsSe2-1/2OsSe2-1_primitive_a0-KS_SPIN_1_K_2-1_0.csr",
+          "size": 11007612,
+          "sha256": "be3e3365079d3436824f36b3854148da274feb4547441b68a9dca256ef4bc7a7"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a0/2OsSe2-1/2OsSe2-1_primitive_a0-S_SPIN_1_K_2-1_0.csr",
+          "size": 11007612,
+          "sha256": "eedbb451e4e793aeeaabf4279d5841ec59f35d3bdff1b879fdab6b231fde62ac"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a0/2OsSe2-1/2OsSe2-1_primitive_a0-KS_SPIN_1_K_3-1_0.csr",
+          "size": 11007612,
+          "sha256": "988569516be0d77260edb0072e71111b49ba5d0c2f22dc12613d5dcb8182bfb0"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a0/2OsSe2-1/2OsSe2-1_primitive_a0-S_SPIN_1_K_3-1_0.csr",
+          "size": 11007612,
+          "sha256": "a61595a10a5790837204f2b27a228237277206d4f823e406374c819d3c44c2c4"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a0/2OsSe2-1/2OsSe2-1_primitive_a0-KS_SPIN_1_K_4-1_0.csr",
+          "size": 11007612,
+          "sha256": "470639601ab441f93245a8a51097ba18936556413805a67a342ec5742d06d298"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a0/2OsSe2-1/2OsSe2-1_primitive_a0-S_SPIN_1_K_4-1_0.csr",
+          "size": 11007612,
+          "sha256": "d346c2b6f8be9aee610b60df165c9b542fc88a293ac00ce2b74910bbebbca5cf"
+        }
+      ]
+    },
+    {
+      "uid": "2OsSe2-1",
+      "element": "Os",
+      "candidate": "a1",
+      "exponent": 0.060415,
+      "output_sha256": "ef77ddf51e4a1ba8da433dc61a2a8b3e57cf215ba13db5d1ec7623e7bb36f22a",
+      "cp2k_warning_count": 0,
+      "cell_orientation_warning": false,
+      "csr": [
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a1/2OsSe2-1/2OsSe2-1_primitive_a1-KS_SPIN_1_K_1-1_0.csr",
+          "size": 11007612,
+          "sha256": "0323cd4989be3659aaf09f1a4ab5595bf069cf21e1811f572f10b18ac5109aa8"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a1/2OsSe2-1/2OsSe2-1_primitive_a1-S_SPIN_1_K_1-1_0.csr",
+          "size": 11007612,
+          "sha256": "8b02be7ea7bfe1658a90d3cc781961459dec2229edc312b4f5d916527f5179fa"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a1/2OsSe2-1/2OsSe2-1_primitive_a1-KS_SPIN_1_K_2-1_0.csr",
+          "size": 11007612,
+          "sha256": "eb78423ca4a38b953551111ec66feedba8dbd322238f114c39eb5ca5eec75e60"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a1/2OsSe2-1/2OsSe2-1_primitive_a1-S_SPIN_1_K_2-1_0.csr",
+          "size": 11007612,
+          "sha256": "eda50874059d0ed7d2981fb1051678cc3a4300d0164b3e3518f6ca0dd5c17705"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a1/2OsSe2-1/2OsSe2-1_primitive_a1-KS_SPIN_1_K_3-1_0.csr",
+          "size": 11007612,
+          "sha256": "819b9dd34971be75d496d9415e1ec7ff836420233d9e3e4022ab4fd056a45b30"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a1/2OsSe2-1/2OsSe2-1_primitive_a1-S_SPIN_1_K_3-1_0.csr",
+          "size": 11007612,
+          "sha256": "be3e358c3240968a4f08739532321f7756c0d85bbe01d88b6d8519af6acc8053"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a1/2OsSe2-1/2OsSe2-1_primitive_a1-KS_SPIN_1_K_4-1_0.csr",
+          "size": 11007612,
+          "sha256": "c39a24c9de38516a890fd80fa243aafa557d8a8e43914c8e0c13b9ff992d5a7a"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a1/2OsSe2-1/2OsSe2-1_primitive_a1-S_SPIN_1_K_4-1_0.csr",
+          "size": 11007612,
+          "sha256": "8e09a1d1099c62b6f68734cc84a0731c616f3da995b21e8b79cbe4236ff8d21c"
+        }
+      ]
+    },
+    {
+      "uid": "2OsSe2-1",
+      "element": "Os",
+      "candidate": "a2",
+      "exponent": 0.066664,
+      "output_sha256": "9949b7f4ef33efc696313538cfbb32c1e95a910e0c797658f81ac50f94b5e6ab",
+      "cp2k_warning_count": 0,
+      "cell_orientation_warning": false,
+      "csr": [
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a2/2OsSe2-1/2OsSe2-1_primitive_a2-KS_SPIN_1_K_1-1_0.csr",
+          "size": 11007612,
+          "sha256": "544d85d2e198aca42a8dd17e1e1b11e4b4540cb6083f80dbeafd3a9789d45cd0"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a2/2OsSe2-1/2OsSe2-1_primitive_a2-S_SPIN_1_K_1-1_0.csr",
+          "size": 11007612,
+          "sha256": "1b0ba33b69792fee14ba05cfd590f05bb7a96eb7e3ebe297699bc17145756e98"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a2/2OsSe2-1/2OsSe2-1_primitive_a2-KS_SPIN_1_K_2-1_0.csr",
+          "size": 11007612,
+          "sha256": "1db0593dc78ee7e5cf45963a599450da647f40e926d24819f556323bab387c53"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a2/2OsSe2-1/2OsSe2-1_primitive_a2-S_SPIN_1_K_2-1_0.csr",
+          "size": 11007612,
+          "sha256": "042159982c2fe305b9eebedaf2559d7f83e9e8a72b4821ffde334c4052df3202"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a2/2OsSe2-1/2OsSe2-1_primitive_a2-KS_SPIN_1_K_3-1_0.csr",
+          "size": 11007612,
+          "sha256": "f8c21c184b6ee2c668a36cd0339f5653a96fc69dc9acfadcf48c147ca4f9ce1a"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a2/2OsSe2-1/2OsSe2-1_primitive_a2-S_SPIN_1_K_3-1_0.csr",
+          "size": 11007612,
+          "sha256": "2557f8cdc1018da3d1e28cf49b756030c5b41a4cb9a9df5a6f135c413cef96b3"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a2/2OsSe2-1/2OsSe2-1_primitive_a2-KS_SPIN_1_K_4-1_0.csr",
+          "size": 11007612,
+          "sha256": "89f70b96f1ff572f93770b76fc3f66b5e752f74123d9bdd6a41d0abcdc27d922"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a2/2OsSe2-1/2OsSe2-1_primitive_a2-S_SPIN_1_K_4-1_0.csr",
+          "size": 11007612,
+          "sha256": "31bb60d15580046d90d2b7d6948b8df0b020531c5efab5b6d98c0e8c9e4f3ef8"
+        }
+      ]
+    },
+    {
+      "uid": "2OsTe2-1",
+      "element": "Os",
+      "candidate": "a0",
+      "exponent": 0.05,
+      "output_sha256": "c1fcc3a891b2824835709812008365eabd38a41b5a6bac76966c1f84e1772a2a",
+      "cp2k_warning_count": 0,
+      "cell_orientation_warning": false,
+      "csr": [
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a0/2OsTe2-1/2OsTe2-1_primitive_a0-KS_SPIN_1_K_1-1_0.csr",
+          "size": 11007612,
+          "sha256": "0f0326a089541579858b9b3b545c4dfe21ec71d35920f94b17ecd3bd95ef5a6a"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a0/2OsTe2-1/2OsTe2-1_primitive_a0-S_SPIN_1_K_1-1_0.csr",
+          "size": 11007612,
+          "sha256": "f5c7af205e3bee725752d9c401be4573d92f885d6c9c6fb0d9717f2123f488ea"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a0/2OsTe2-1/2OsTe2-1_primitive_a0-KS_SPIN_1_K_2-1_0.csr",
+          "size": 11007612,
+          "sha256": "967fd3af08ba068d04686f46f9cd28d5b51d9ce6ea90f00c09888ac10cb5e30c"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a0/2OsTe2-1/2OsTe2-1_primitive_a0-S_SPIN_1_K_2-1_0.csr",
+          "size": 11007612,
+          "sha256": "316e1cb9725d671ae02e4e26648d6782a9f843a35d1fffc2155d2198d1b6e350"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a0/2OsTe2-1/2OsTe2-1_primitive_a0-KS_SPIN_1_K_3-1_0.csr",
+          "size": 11007612,
+          "sha256": "6cf4eef110783ca7ca9dafc959fb0c25943f013b84c65255d0d7cb0793522bcd"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a0/2OsTe2-1/2OsTe2-1_primitive_a0-S_SPIN_1_K_3-1_0.csr",
+          "size": 11007612,
+          "sha256": "4c74205122be06f160d1523c28263b397a8e48e8fd01c93749940c432c2f7111"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a0/2OsTe2-1/2OsTe2-1_primitive_a0-KS_SPIN_1_K_4-1_0.csr",
+          "size": 11007612,
+          "sha256": "c1f8fc7cb57edd32e687c528803217d785604faa0c8d633fffe91ad58b483c7a"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a0/2OsTe2-1/2OsTe2-1_primitive_a0-S_SPIN_1_K_4-1_0.csr",
+          "size": 11007612,
+          "sha256": "86a5ec4f4d46e32db13159aaca67f95bd7ae7e03d737eb2b2afa3d1972c89d53"
+        }
+      ]
+    },
+    {
+      "uid": "2OsTe2-1",
+      "element": "Os",
+      "candidate": "a1",
+      "exponent": 0.060415,
+      "output_sha256": "770f1ab122aeda3709d963bf986aa2ee5b5dc20649134bacf1c1b28397cc3eb3",
+      "cp2k_warning_count": 0,
+      "cell_orientation_warning": false,
+      "csr": [
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a1/2OsTe2-1/2OsTe2-1_primitive_a1-KS_SPIN_1_K_1-1_0.csr",
+          "size": 11007612,
+          "sha256": "40ee1b89bb24dce21b5156d18670b28c19e7f96ccc9d70a94d4298f5e268b2d3"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a1/2OsTe2-1/2OsTe2-1_primitive_a1-S_SPIN_1_K_1-1_0.csr",
+          "size": 11007612,
+          "sha256": "6d8cb8e1ba9dc9bab9ab7159bc1886f0be6eb684399865aaac94e72eee188f2f"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a1/2OsTe2-1/2OsTe2-1_primitive_a1-KS_SPIN_1_K_2-1_0.csr",
+          "size": 11007612,
+          "sha256": "480f9b6ade72c0d6e21e4a854efbdff70709200853319757111e85ca9421de7c"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a1/2OsTe2-1/2OsTe2-1_primitive_a1-S_SPIN_1_K_2-1_0.csr",
+          "size": 11007612,
+          "sha256": "5522cd9a1ef5f57c8f3c958f520fd3a59454163972ab2e6adcd8e12bbe79b4c4"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a1/2OsTe2-1/2OsTe2-1_primitive_a1-KS_SPIN_1_K_3-1_0.csr",
+          "size": 11007612,
+          "sha256": "f617df45f27268d9ea348332f53070acf4e05b2a3ee229b9dcddc68492c9cb59"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a1/2OsTe2-1/2OsTe2-1_primitive_a1-S_SPIN_1_K_3-1_0.csr",
+          "size": 11007612,
+          "sha256": "c0320203317ab49306fdfa6fdad10f016b61f8cd4f8d5386ac6d9d32ba031481"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a1/2OsTe2-1/2OsTe2-1_primitive_a1-KS_SPIN_1_K_4-1_0.csr",
+          "size": 11007612,
+          "sha256": "71d39630421a9f8687eddf6bd2a670a27d3fbed9039751bab26b127e65f11769"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a1/2OsTe2-1/2OsTe2-1_primitive_a1-S_SPIN_1_K_4-1_0.csr",
+          "size": 11007612,
+          "sha256": "676fa81e6a1904f8b35e13e54de0bc9f580a91d34cb5bd2a2b3c8c68d429ca38"
+        }
+      ]
+    },
+    {
+      "uid": "2OsTe2-1",
+      "element": "Os",
+      "candidate": "a2",
+      "exponent": 0.066664,
+      "output_sha256": "e7c3473e48cddbd7110e4ae6a9549662ef663b82fa2aae2ab1dfe1d8022271d1",
+      "cp2k_warning_count": 0,
+      "cell_orientation_warning": false,
+      "csr": [
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a2/2OsTe2-1/2OsTe2-1_primitive_a2-KS_SPIN_1_K_1-1_0.csr",
+          "size": 11007612,
+          "sha256": "887558155c9f13333bba7944aa4ccbd0c937446fb804ef2f0a41098407fc7878"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a2/2OsTe2-1/2OsTe2-1_primitive_a2-S_SPIN_1_K_1-1_0.csr",
+          "size": 11007612,
+          "sha256": "c8a18e2f9af0399c1cb2724b300bbab8d5a58843687ca0752305629e4d26eebe"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a2/2OsTe2-1/2OsTe2-1_primitive_a2-KS_SPIN_1_K_2-1_0.csr",
+          "size": 11007612,
+          "sha256": "e997a03882fbbfc43610cd3d9464a3055409975061cd591c9e15a7d428e04947"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a2/2OsTe2-1/2OsTe2-1_primitive_a2-S_SPIN_1_K_2-1_0.csr",
+          "size": 11007612,
+          "sha256": "4ab41a3bb8a7bd1f7d6d820052ec4f761c35664038b9d76b3b517202d836beae"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a2/2OsTe2-1/2OsTe2-1_primitive_a2-KS_SPIN_1_K_3-1_0.csr",
+          "size": 11007612,
+          "sha256": "68eea9b8552e0ff896f8c3bf15e3e8bbbbaaa76eb39a2a3adde131da8ce49ab8"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a2/2OsTe2-1/2OsTe2-1_primitive_a2-S_SPIN_1_K_3-1_0.csr",
+          "size": 11007612,
+          "sha256": "12f84ed3b6192c980e0904f1f7c439c318b9b55ef6cd8f972bd56befd022119b"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a2/2OsTe2-1/2OsTe2-1_primitive_a2-KS_SPIN_1_K_4-1_0.csr",
+          "size": 11007612,
+          "sha256": "addb2af5359ab5519b940e31f864745826b66a385f686e62de3e33b18981c1ce"
+        },
+        {
+          "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/Os/a2/2OsTe2-1/2OsTe2-1_primitive_a2-S_SPIN_1_K_4-1_0.csr",
+          "size": 11007612,
+          "sha256": "a05a65cc5e60e5944efca0410334f3a5d0791b5f4422dc0dd30ea415dc54c0c0"
+        }
+      ]
+    }
+  ]
+}

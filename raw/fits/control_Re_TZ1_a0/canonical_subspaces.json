@@ -1,0 +1,42 @@
+{
+  "4ReO2-1_Re_TZ1_a0": {
+    "ranks": [
+      340,
+      340,
+      340,
+      340
+    ],
+    "minimum_distance_to_cutoff": 4.366726266056526e-05,
+    "cutoff": 1e-05
+  },
+  "4ReS2-1_Re_TZ1_a0": {
+    "ranks": [
+      340,
+      340,
+      340,
+      340
+    ],
+    "minimum_distance_to_cutoff": 0.00010297959487497624,
+    "cutoff": 1e-05
+  },
+  "4ReSe2-1_Re_TZ1_a0": {
+    "ranks": [
+      340,
+      340,
+      340,
+      340
+    ],
+    "minimum_distance_to_cutoff": 0.00011328956283403435,
+    "cutoff": 1e-05
+  },
+  "4ReTe2-1_Re_TZ1_a0": {
+    "ranks": [
+      340,
+      340,
+      340,
+      340
+    ],
+    "minimum_distance_to_cutoff": 0.00015836434614313337,
+    "cutoff": 1e-05
+  }
+}

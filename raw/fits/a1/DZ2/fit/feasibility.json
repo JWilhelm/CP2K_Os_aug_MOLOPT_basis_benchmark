@@ -1,0 +1,7 @@
+{
+  "success": true,
+  "iterations": 1,
+  "loss": 0.0,
+  "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+  "elapsed_seconds": 19.669720643083565
+}

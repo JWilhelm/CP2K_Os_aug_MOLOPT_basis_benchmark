@@ -1,0 +1,166 @@
+{
+  "entries": [
+    {
+      "family": "SZ2",
+      "label": "aug-SZ2-MOLOPT-PBE-GTH-q16",
+      "candidate": "a0",
+      "fit_success": true,
+      "best_loss_ev2": 0.0706088012065056,
+      "all_losses": {
+        "a0": 0.0706088012065056,
+        "a1": 0.17668984640975977,
+        "a2": 0.12261977804100416
+      },
+      "seed": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/trial_seeds/Os_SZ2_a0.basis",
+      "seed_sha256": "241b115c51e54ac2e7d088c28a98eb2ccb32b5b739a5a8ba3ab087d131ecac89",
+      "full": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/direct/Os_SZ2_full.basis",
+      "full_sha256": "223bae93d50c37da46952639adca3d6bbfabd384b61d5dddfde19dc8aa95cdfc",
+      "compact6": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/direct/Os_SZ2_compact6.basis",
+      "compact6_sha256": "5a2d1f5680f505f8aa5e8bd7864698aaacefb148236cdc099c9c6ee3d187f212",
+      "header": [
+        2,
+        0,
+        3,
+        7,
+        3,
+        2,
+        2,
+        1
+      ],
+      "min_exponent": 0.05,
+      "min_next_ratio": 0.7059155724975293,
+      "max_rounding_change": 4.979535119797873e-07,
+      "lost_coefficients": 0
+    },
+    {
+      "family": "DZ1",
+      "label": "aug-DZ1-MOLOPT-PBE-GTH-q16",
+      "candidate": "a0",
+      "fit_success": true,
+      "best_loss_ev2": 0.08256758258913462,
+      "all_losses": {
+        "a0": 0.08256758258913462,
+        "a1": 0.12397995636372312,
+        "a2": 0.10691634438075076
+      },
+      "seed": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/trial_seeds/Os_DZ1_a0.basis",
+      "seed_sha256": "dc564510756b520b9bb43327092d27462592e61eac299abc6ddbbf3a5a8ce331",
+      "full": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/direct/Os_DZ1_full.basis",
+      "full_sha256": "8c240d6967c68ca5abb4cdd758799c536db4518b16d13d9ca78e953e63da22a0",
+      "compact6": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/direct/Os_DZ1_compact6.basis",
+      "compact6_sha256": "a0b4112fcefc90296a4e9cba56bb555f89a6c694c68c826cdc8b154ba33a2352",
+      "header": [
+        2,
+        0,
+        3,
+        7,
+        4,
+        3,
+        3,
+        2
+      ],
+      "min_exponent": 0.05,
+      "min_next_ratio": 0.7059155724975293,
+      "max_rounding_change": 4.979535119797873e-07,
+      "lost_coefficients": 0
+    },
+    {
+      "family": "DZ2",
+      "label": "aug-DZ2-MOLOPT-PBE-GTH-q16",
+      "candidate": "a0",
+      "fit_success": false,
+      "best_loss_ev2": 0.04727836887748917,
+      "all_losses": {
+        "a0": 0.04727836887748917,
+        "a1": 0.10229705008556286,
+        "a2": 0.1366348376469756
+      },
+      "seed": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/trial_seeds/Os_DZ2_a0.basis",
+      "seed_sha256": "a0d34e51d00fcdc894d53c938c4e56666427a967e27fca1f7d889ebad1764a91",
+      "full": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/direct/Os_DZ2_full.basis",
+      "full_sha256": "1d78e3d0df3ba491de03f43b580262c21391c9b8bf0bd6eef389806414287b05",
+      "compact6": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/direct/Os_DZ2_compact6.basis",
+      "compact6_sha256": "894476226960df208558d9adb681424d8240fa36e8ae9a28b71348fbcc7ea245",
+      "header": [
+        2,
+        0,
+        4,
+        7,
+        4,
+        3,
+        3,
+        2,
+        1
+      ],
+      "min_exponent": 0.05,
+      "min_next_ratio": 0.7059155724975293,
+      "max_rounding_change": 4.979535119797873e-07,
+      "lost_coefficients": 0
+    },
+    {
+      "family": "TZ1",
+      "label": "aug-TZ1-MOLOPT-PBE-GTH-q16",
+      "candidate": "a0",
+      "fit_success": true,
+      "best_loss_ev2": 0.054552679006961376,
+      "all_losses": {
+        "a0": 0.054552679006961376,
+        "a1": 0.08677981614367482,
+        "a2": 0.10176007237679538
+      },
+      "seed": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/trial_seeds/Os_TZ1_a0.basis",
+      "seed_sha256": "a769730214708c51390b513abe3dda11ea98ceefa3c8c46f8d2080c4a55c8ac3",
+      "full": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/direct/Os_TZ1_full.basis",
+      "full_sha256": "8a11df38128eb14d2f8ccd7defaab82b316a6e2ddb48e1eca6c72fdf6e2bbc0f",
+      "compact6": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/direct/Os_TZ1_compact6.basis",
+      "compact6_sha256": "7f3546bc81b091adc524499a54e0fe607b73e3268fc74461978e40f3cdf07cd7",
+      "header": [
+        2,
+        0,
+        3,
+        7,
+        5,
+        4,
+        4,
+        2
+      ],
+      "min_exponent": 0.05,
+      "min_next_ratio": 0.7059155724975293,
+      "max_rounding_change": 4.979535119797873e-07,
+      "lost_coefficients": 0
+    },
+    {
+      "family": "TZ2",
+      "label": "aug-TZ2-MOLOPT-PBE-GTH-q16",
+      "candidate": "a0",
+      "fit_success": true,
+      "best_loss_ev2": 0.04197227867479275,
+      "all_losses": {
+        "a0": 0.04197227867479275,
+        "a1": 0.06652616555434943,
+        "a2": 0.08565346620200338
+      },
+      "seed": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/trial_seeds/Os_TZ2_a0.basis",
+      "seed_sha256": "6cce494b81a58e76b0067dcf46ebd06ab6104e20eb5aaecb92298bfd9937337b",
+      "full": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/direct/Os_TZ2_full.basis",
+      "full_sha256": "5950fc8247b729deebfd8784c965ab8fbdd128b7436d5a181d339f34f7e2153a",
+      "compact6": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/direct/Os_TZ2_compact6.basis",
+      "compact6_sha256": "d26628abba6c351264a2947f78c25ff090a7080928441d11846df721de851b60",
+      "header": [
+        2,
+        0,
+        4,
+        7,
+        5,
+        4,
+        4,
+        2,
+        1
+      ],
+      "min_exponent": 0.05,
+      "min_next_ratio": 0.7059155724975293,
+      "max_rounding_change": 4.996010892002745e-07,
+      "lost_coefficients": 0
+    }
+  ]
+}

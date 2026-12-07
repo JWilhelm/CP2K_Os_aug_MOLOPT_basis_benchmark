@@ -1,0 +1,42 @@
+{
+  "1IOsPtBr5-1_Os_TZ2_a2": {
+    "ranks": [
+      197,
+      197,
+      197,
+      197
+    ],
+    "minimum_distance_to_cutoff": 8.886789524561642e-05,
+    "cutoff": 1e-05
+  },
+  "2OsS2-1_Os_TZ2_a2": {
+    "ranks": [
+      179,
+      180,
+      179,
+      178
+    ],
+    "minimum_distance_to_cutoff": 1.735129635004523e-08,
+    "cutoff": 1e-05
+  },
+  "2OsSe2-1_Os_TZ2_a2": {
+    "ranks": [
+      181,
+      182,
+      180,
+      182
+    ],
+    "minimum_distance_to_cutoff": 2.048422470695239e-06,
+    "cutoff": 1e-05
+  },
+  "2OsTe2-1_Os_TZ2_a2": {
+    "ranks": [
+      182,
+      182,
+      182,
+      184
+    ],
+    "minimum_distance_to_cutoff": 5.528805980094651e-07,
+    "cutoff": 1e-05
+  }
+}

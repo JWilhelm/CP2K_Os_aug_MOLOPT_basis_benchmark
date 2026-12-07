@@ -1,0 +1,24 @@
+{
+  "uid": "2OsSe2-1",
+  "family": "SZ2",
+  "candidate": "a2",
+  "target": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/references_buffer_plus4_nscf_remaining_v1/2OsSe2-1/inputo_EIG",
+  "target_sha256": "6844c8bc7a18e0d0a35e7bce9e19d9e03272d62e2b26737a9d1751e5205e9d34",
+  "primitive_sha256": "93ac2ecb31325dd5ffcbf41a38f26936517bda40f2df884038bda3136455ff28",
+  "trial_sha256": "fb6dc6c4a57e419380b653dce4e7baad6f00dc5627ecae0906ffc976731aef3d",
+  "nocc": 28,
+  "nband": 44,
+  "nref": 418,
+  "ntrial": 120,
+  "nparameters": 24,
+  "cbm_margin_ev": 6.617240000000001,
+  "atoms": [
+    "Os",
+    "Se",
+    "Se",
+    "Os",
+    "Se",
+    "Se"
+  ],
+  "case_sha256": "6b7d961b51a0caaca45669a10affa3d60fba9662b0d4eba5448463b9ac9b27e5"
+}

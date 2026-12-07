@@ -1,0 +1,8 @@
+{
+  "first_evaluation_seconds": 10.290347862057388,
+  "initial_loss": 0.5265135952929787,
+  "nmaterials": 4,
+  "nparameters": 24,
+  "window_ev": 5.0,
+  "condition_limit": 1000000.0
+}

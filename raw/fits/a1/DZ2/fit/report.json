@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+  "iterations": 26,
+  "evaluations": 56,
+  "elapsed_seconds": 42.551822095992975,
+  "best_loss": 0.10229705008556286,
+  "final_loss": 0.10229705008556286,
+  "cases": {
+    "1IOsPtBr5-1_Os_DZ2_a1": {
+      "condition": 27965.625468847655,
+      "valid": true,
+      "rmse_ev": 0.3456810459943587,
+      "n_bands": 106,
+      "max_abs_ev": 1.8845306408097233
+    },
+    "2OsS2-1_Os_DZ2_a1": {
+      "condition": 76372760.6304724,
+      "valid": true,
+      "rmse_ev": 0.16879151874082318,
+      "n_bands": 87,
+      "max_abs_ev": 1.0100752084795959
+    },
+    "2OsSe2-1_Os_DZ2_a1": {
+      "condition": 60907960.02682598,
+      "valid": true,
+      "rmse_ev": 0.33433738398200924,
+      "n_bands": 91,
+      "max_abs_ev": 1.5873509169280178
+    },
+    "2OsTe2-1_Os_DZ2_a1": {
+      "condition": 31347920.614041366,
+      "valid": true,
+      "rmse_ev": 0.38654980488383434,
+      "n_bands": 102,
+      "max_abs_ev": 1.5598757824264657
+    }
+  },
+  "input_sha256": {
+    "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/fits/a1/DZ2/cases/1IOsPtBr5-1/1IOsPtBr5-1_Os_DZ2_a1.npz": "94dfe56a672dfc0e4ae5520247a645a03b0c128aa8783938d189977e75c49e11",
+    "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/fits/a1/DZ2/cases/2OsS2-1/2OsS2-1_Os_DZ2_a1.npz": "f1e19641639098eb12b445f7093340123440d86193265f3c6fbc067de8f0bd35",
+    "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/fits/a1/DZ2/cases/2OsSe2-1/2OsSe2-1_Os_DZ2_a1.npz": "8589320a50b06ce32f25ecfd757d8ea844db51cd8d90e63095d0d44230d0f414",
+    "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/fits/a1/DZ2/cases/2OsTe2-1/2OsTe2-1_Os_DZ2_a1.npz": "d8b234dc20e5a3dd48fbe6baccdade2b9b3d0d1c5864f1be0a8bdb909121fdb1"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+  "iterations": 442,
+  "evaluations": 549,
+  "elapsed_seconds": 1503.0914265839383,
+  "best_loss": 0.018407192394590172,
+  "final_loss": 0.018407192394590172,
+  "cases": {
+    "4ReO2-1_Re_TZ1_a0": {
+      "condition": 810596506.90485,
+      "valid": true,
+      "rmse_ev": 0.029999986730291413,
+      "n_bands": 125,
+      "max_abs_ev": 0.2453040691587649
+    },
+    "4ReS2-1_Re_TZ1_a0": {
+      "condition": 103795211.99562658,
+      "valid": true,
+      "rmse_ev": 0.10418427807236463,
+      "n_bands": 163,
+      "max_abs_ev": 0.5297855976319212
+    },
+    "4ReSe2-1_Re_TZ1_a0": {
+      "condition": 69551840.17980583,
+      "valid": true,
+      "rmse_ev": 0.16364550737500888,
+      "n_bands": 177,
+      "max_abs_ev": 0.7175791700870544
+    },
+    "4ReTe2-1_Re_TZ1_a0": {
+      "condition": 33977954.572230875,
+      "valid": true,
+      "rmse_ev": 0.187335406405354,
+      "n_bands": 202,
+      "max_abs_ev": 0.7883480551906041
+    }
+  },
+  "input_sha256": {
+    "reoptimization_40_re_fit_window5_v1/Re/a0/TZ1/cases/4ReO2-1/4ReO2-1_Re_TZ1_a0.npz": "4ef3517e3d0aa55ca42b082d054ba5ebe62a60513e72138d1729eef9ae543dad",
+    "reoptimization_40_re_fit_window5_v1/Re/a0/TZ1/cases/4ReS2-1/4ReS2-1_Re_TZ1_a0.npz": "d2da330443bcab0e9b71ccb0f04b5488a3fd4b102ef568b1637938c3e1532b2b",
+    "reoptimization_40_re_fit_window5_v1/Re/a0/TZ1/cases/4ReSe2-1/4ReSe2-1_Re_TZ1_a0.npz": "5beb7ee1bc1c656deb6f08e2198b3441333766e0a69d639e07b85d1eae78e92c",
+    "reoptimization_40_re_fit_window5_v1/Re/a0/TZ1/cases/4ReTe2-1/4ReTe2-1_Re_TZ1_a0.npz": "f5d657a6d94af30bef96f49aae3b72552206c85ba771fd99e7b52786816fc14a"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+  "iterations": 581,
+  "evaluations": 684,
+  "elapsed_seconds": 256.12485867808573,
+  "best_loss": 0.10176007237679538,
+  "final_loss": 0.10176007237679538,
+  "cases": {
+    "1IOsPtBr5-1_Os_TZ1_a2": {
+      "condition": 533463.58815201,
+      "valid": true,
+      "rmse_ev": 0.35657856143228145,
+      "n_bands": 106,
+      "max_abs_ev": 1.9015818709744252
+    },
+    "2OsS2-1_Os_TZ1_a2": {
+      "condition": 20589308.362157602,
+      "valid": true,
+      "rmse_ev": 0.16067839352754615,
+      "n_bands": 87,
+      "max_abs_ev": 0.8382112226248273
+    },
+    "2OsSe2-1_Os_TZ1_a2": {
+      "condition": 28980878.15470944,
+      "valid": true,
+      "rmse_ev": 0.3006037177626081,
+      "n_bands": 91,
+      "max_abs_ev": 1.1938662382328928
+    },
+    "2OsTe2-1_Os_TZ1_a2": {
+      "condition": 23199199.18144435,
+      "valid": true,
+      "rmse_ev": 0.40461324466059123,
+      "n_bands": 102,
+      "max_abs_ev": 1.5753363119106405
+    }
+  },
+  "input_sha256": {
+    "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/fits/a2/TZ1/cases/1IOsPtBr5-1/1IOsPtBr5-1_Os_TZ1_a2.npz": "152331c0ffed3b192f022b2df2e92f9c17bc75a5c138716e442ef9be4ba354bd",
+    "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/fits/a2/TZ1/cases/2OsS2-1/2OsS2-1_Os_TZ1_a2.npz": "b2f28e40c99a48549d722b810cdc454b4c4e4b8cd7815ae95b474c3fc319c6b5",
+    "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/fits/a2/TZ1/cases/2OsSe2-1/2OsSe2-1_Os_TZ1_a2.npz": "794e54d317e836f8d2b9b5c41d80cf3c7f23fbbce6256af4f862590cd431cd89",
+    "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/fits/a2/TZ1/cases/2OsTe2-1/2OsTe2-1_Os_TZ1_a2.npz": "cdeee39dbcb76dda1189d42584c1905b030d1dc97627f0a43d33270491c9eb12"
+  }
+}

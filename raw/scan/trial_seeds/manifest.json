@@ -1,0 +1,170 @@
+{
+  "purpose": "Unfitted Os trial seeds",
+  "bases": [
+    {
+      "element": "Os",
+      "family": "SZ2",
+      "candidate": "a0",
+      "alpha": 0.05,
+      "parent_min": 0.07083037538395,
+      "source": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/optimizer_v1/initial_contractible_v4/Os_SZ2.basis",
+      "source_sha256": "1cb2b372a36985dba44dc98862e60f54a767f9e2ae2d3f5dd4b8a05143746a42",
+      "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/trial_seeds/Os_SZ2_a0.basis",
+      "sha256": "241b115c51e54ac2e7d088c28a98eb2ccb32b5b739a5a8ba3ab087d131ecac89"
+    },
+    {
+      "element": "Os",
+      "family": "DZ1",
+      "candidate": "a0",
+      "alpha": 0.05,
+      "parent_min": 0.07083037538395,
+      "source": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/optimizer_v1/initial_contractible_v4/Os_DZ1.basis",
+      "source_sha256": "9142d926884d0a06b1a82b2d754939214eb91ac65afeea3f66364a7a43073c2d",
+      "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/trial_seeds/Os_DZ1_a0.basis",
+      "sha256": "dc564510756b520b9bb43327092d27462592e61eac299abc6ddbbf3a5a8ce331"
+    },
+    {
+      "element": "Os",
+      "family": "DZ2",
+      "candidate": "a0",
+      "alpha": 0.05,
+      "parent_min": 0.07083037538395,
+      "source": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/optimizer_v1/initial_contractible_v4/Os_DZ2.basis",
+      "source_sha256": "6aba59d9560fcf9d0501da94cef434653f84b549a3d8212473529e013fd34a44",
+      "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/trial_seeds/Os_DZ2_a0.basis",
+      "sha256": "a0d34e51d00fcdc894d53c938c4e56666427a967e27fca1f7d889ebad1764a91"
+    },
+    {
+      "element": "Os",
+      "family": "TZ1",
+      "candidate": "a0",
+      "alpha": 0.05,
+      "parent_min": 0.07083037538395,
+      "source": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/optimizer_v1/initial_contractible_v4/Os_TZ1.basis",
+      "source_sha256": "e98c8f6955438049c48b138e30699311d4b4879a07766ca535c6fdd9f9901a08",
+      "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/trial_seeds/Os_TZ1_a0.basis",
+      "sha256": "a769730214708c51390b513abe3dda11ea98ceefa3c8c46f8d2080c4a55c8ac3"
+    },
+    {
+      "element": "Os",
+      "family": "TZ2",
+      "candidate": "a0",
+      "alpha": 0.05,
+      "parent_min": 0.07083037538395,
+      "source": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/optimizer_v1/initial_contractible_v4/Os_TZ2.basis",
+      "source_sha256": "a54cf46428579d4316894e57ef94b53d7270b8608d8692002e59f0709abfb669",
+      "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/trial_seeds/Os_TZ2_a0.basis",
+      "sha256": "6cce494b81a58e76b0067dcf46ebd06ab6104e20eb5aaecb92298bfd9937337b"
+    },
+    {
+      "element": "Os",
+      "family": "SZ2",
+      "candidate": "a1",
+      "alpha": 0.060415,
+      "parent_min": 0.07083037538395,
+      "source": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/optimizer_v1/initial_contractible_v4/Os_SZ2.basis",
+      "source_sha256": "1cb2b372a36985dba44dc98862e60f54a767f9e2ae2d3f5dd4b8a05143746a42",
+      "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/trial_seeds/Os_SZ2_a1.basis",
+      "sha256": "ec07c57bd115823014a8888b87d077aaa4e10a3c1c6776b0b25be8b809cc4a1e"
+    },
+    {
+      "element": "Os",
+      "family": "DZ1",
+      "candidate": "a1",
+      "alpha": 0.060415,
+      "parent_min": 0.07083037538395,
+      "source": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/optimizer_v1/initial_contractible_v4/Os_DZ1.basis",
+      "source_sha256": "9142d926884d0a06b1a82b2d754939214eb91ac65afeea3f66364a7a43073c2d",
+      "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/trial_seeds/Os_DZ1_a1.basis",
+      "sha256": "bcf50e080a23676ddaed4b35b266b2cce1548ca70db0acc7024226aaf3dfe08f"
+    },
+    {
+      "element": "Os",
+      "family": "DZ2",
+      "candidate": "a1",
+      "alpha": 0.060415,
+      "parent_min": 0.07083037538395,
+      "source": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/optimizer_v1/initial_contractible_v4/Os_DZ2.basis",
+      "source_sha256": "6aba59d9560fcf9d0501da94cef434653f84b549a3d8212473529e013fd34a44",
+      "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/trial_seeds/Os_DZ2_a1.basis",
+      "sha256": "15ddac3e30584b07c488fd455854ba1404c936493da7ac1244ee0f8b79d9d9d4"
+    },
+    {
+      "element": "Os",
+      "family": "TZ1",
+      "candidate": "a1",
+      "alpha": 0.060415,
+      "parent_min": 0.07083037538395,
+      "source": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/optimizer_v1/initial_contractible_v4/Os_TZ1.basis",
+      "source_sha256": "e98c8f6955438049c48b138e30699311d4b4879a07766ca535c6fdd9f9901a08",
+      "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/trial_seeds/Os_TZ1_a1.basis",
+      "sha256": "43cf8d53289e0eb65dd5656a933b4ffcfa092d95b415b2efdecbde29ed21dc7b"
+    },
+    {
+      "element": "Os",
+      "family": "TZ2",
+      "candidate": "a1",
+      "alpha": 0.060415,
+      "parent_min": 0.07083037538395,
+      "source": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/optimizer_v1/initial_contractible_v4/Os_TZ2.basis",
+      "source_sha256": "a54cf46428579d4316894e57ef94b53d7270b8608d8692002e59f0709abfb669",
+      "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/trial_seeds/Os_TZ2_a1.basis",
+      "sha256": "b842d3013c94bcc234382b168d288566c5cc7c896844a33a6162d3b6e8230107"
+    },
+    {
+      "element": "Os",
+      "family": "SZ2",
+      "candidate": "a2",
+      "alpha": 0.066664,
+      "parent_min": 0.07083037538395,
+      "source": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/optimizer_v1/initial_contractible_v4/Os_SZ2.basis",
+      "source_sha256": "1cb2b372a36985dba44dc98862e60f54a767f9e2ae2d3f5dd4b8a05143746a42",
+      "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/trial_seeds/Os_SZ2_a2.basis",
+      "sha256": "fb6dc6c4a57e419380b653dce4e7baad6f00dc5627ecae0906ffc976731aef3d"
+    },
+    {
+      "element": "Os",
+      "family": "DZ1",
+      "candidate": "a2",
+      "alpha": 0.066664,
+      "parent_min": 0.07083037538395,
+      "source": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/optimizer_v1/initial_contractible_v4/Os_DZ1.basis",
+      "source_sha256": "9142d926884d0a06b1a82b2d754939214eb91ac65afeea3f66364a7a43073c2d",
+      "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/trial_seeds/Os_DZ1_a2.basis",
+      "sha256": "300e09464ad619851bcd97ba8fd2f708e60e7a3120c19af850667c67cc3fb280"
+    },
+    {
+      "element": "Os",
+      "family": "DZ2",
+      "candidate": "a2",
+      "alpha": 0.066664,
+      "parent_min": 0.07083037538395,
+      "source": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/optimizer_v1/initial_contractible_v4/Os_DZ2.basis",
+      "source_sha256": "6aba59d9560fcf9d0501da94cef434653f84b549a3d8212473529e013fd34a44",
+      "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/trial_seeds/Os_DZ2_a2.basis",
+      "sha256": "73586cf64f88d16c08ec5e98501ea5946b69fac9b970dd9bde1d4945f34f984a"
+    },
+    {
+      "element": "Os",
+      "family": "TZ1",
+      "candidate": "a2",
+      "alpha": 0.066664,
+      "parent_min": 0.07083037538395,
+      "source": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/optimizer_v1/initial_contractible_v4/Os_TZ1.basis",
+      "source_sha256": "e98c8f6955438049c48b138e30699311d4b4879a07766ca535c6fdd9f9901a08",
+      "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/trial_seeds/Os_TZ1_a2.basis",
+      "sha256": "39e44e207a69d48a9915561cb8acb9d7debb508a96bb6dc97387c216efd28ec3"
+    },
+    {
+      "element": "Os",
+      "family": "TZ2",
+      "candidate": "a2",
+      "alpha": 0.066664,
+      "parent_min": 0.07083037538395,
+      "source": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/optimizer_v1/initial_contractible_v4/Os_TZ2.basis",
+      "source_sha256": "a54cf46428579d4316894e57ef94b53d7270b8608d8692002e59f0709abfb669",
+      "path": "/scratch/hpc-prf-metdyn/eprop2d1_Jan/06_CP2K_development/072_c2db_ao_basis_optimization_20261022/os_aug_molopt_20261207/scan/trial_seeds/Os_TZ2_a2.basis",
+      "sha256": "0e63e31808ef36522e9a329c649c2da1bd572c594e6039015e74dd27972704ef"
+    }
+  ]
+}
